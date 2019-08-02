@@ -1,4 +1,6 @@
 * API Documentation
+  * Spec Documentation
+  * Swagger Documentation  
 * API Client
 * API Functionality
 * API Security
@@ -22,6 +24,7 @@
 * Encoding
 * Encryption
 * Request Chaining
+* Parsing Response
 * Test Design Techniques
   * Positive Scenarios
   * Negative Scenarios
