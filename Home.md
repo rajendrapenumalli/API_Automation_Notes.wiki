@@ -8,6 +8,10 @@
 * API Payload
 * API Data
 * API Validation
+ * Response Code  
+ * Response headers
+ * Response Content
+ * SLA
 * Headers
 * Request
 * Response
