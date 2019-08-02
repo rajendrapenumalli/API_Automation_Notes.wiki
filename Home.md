@@ -20,6 +20,7 @@
 * Common Bugs
 * Encoding
 * Encryption
+* Request Chaining
 
 
 
