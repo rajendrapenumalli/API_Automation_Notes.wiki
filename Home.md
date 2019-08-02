@@ -14,6 +14,8 @@
 * Response Code
 * Error Codes
 * Common Bugs
+* Encoding
+* Encryption
 
 
 
