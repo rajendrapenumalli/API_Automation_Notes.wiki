@@ -23,6 +23,14 @@
 * Encryption
 * Request Chaining
 * Test Design Techniques
+  * Positive Scenarios
+  * Negative Scenarios
+* Tools
+  * SoapUI
+  * PostMan
+  * REstAssured
+  * JMeter
+
 
 
 
