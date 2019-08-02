@@ -16,11 +16,14 @@
 * Request
 * Response
 * Response Code
-* Error Codes
+  * Valid Codes
+  * Error Codes
 * Common Bugs
 * Encoding
 * Encryption
 * Request Chaining
+* Test Design Techniques
+
 
 
 
