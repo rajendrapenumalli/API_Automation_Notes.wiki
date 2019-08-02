@@ -33,7 +33,6 @@
      * with invalid mandatory and valid optional parameters
      * with all valid mandatory and invalid optional parameters
   * Fuzzing
-
 * Tools
   * SoapUI
   * PostMan
