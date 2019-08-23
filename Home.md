@@ -38,9 +38,11 @@
   * PostMan
   * REstAssured
   * JMeter
+  * cUrl +bash+shell Unit
 
 
 
-
+### References:
+https://github.com/rajendrapenumalli/automation-api-quickstart
 
 
