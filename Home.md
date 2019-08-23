@@ -33,13 +33,22 @@
      * with invalid mandatory and valid optional parameters
      * with all valid mandatory and invalid optional parameters
   * Fuzzing
+    * HTTP Method
+    * Query Parameters
+    * Body Parameters 
 * Tools
   * SoapUI
   * PostMan
-  * REstAssured
+  * RestAssured
   * JMeter
   * cUrl +bash+shell Unit
 
+```
+API Automation  typically comprise three steps. These usually go by the names:
+  *  Arrange
+  *  Trigger
+  *  Assert
+```
 
 
 ### References:
