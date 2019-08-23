@@ -43,6 +43,7 @@
 
 
 ### References:
-https://github.com/rajendrapenumalli/automation-api-quickstart
+* https://github.com/rajendrapenumalli/automation-api-quickstart
+* https://github.com/rajendrapenumalli/curl-code-snippets
 
 
