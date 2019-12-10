@@ -3,6 +3,7 @@
 * **XML** only data format for Web Services
 * Parsing JSON
   * JSON parser(Json.Simple, Jackson, Gson)
+  * Groovy jsonsulrper
 * JSON path
 * JSON Pretty Print
 * Parsing XML
