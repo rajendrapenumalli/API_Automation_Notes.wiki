@@ -8,4 +8,5 @@
 * HTTP request Chaining
 * HTTP Authentication 
   * Managing Session
+* HTTP status codes 
 
