@@ -3,3 +3,6 @@
 1. Creating script that run across environments(Separating and loading data from command line arguments)
 1. Following Coding Conventions 
 1. Remove Hard Coded Data and Drive from parameters
+1. Enforcing SLA assertions
+1. Creating Suite that can  run in Sanity/Regression Modes
+1. Mock Dependencies
