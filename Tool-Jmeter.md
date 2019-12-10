@@ -19,4 +19,5 @@
 * Jmeter project Recording by Proxy
 * Jmeter project Creation from Swagger documentation
 * Jmeter File Upload
-* Groovy Scriping
+* Groovy Scripting
+* Jmeter Plugin Manager-Plugins
