@@ -38,3 +38,5 @@
   * 5xx (server error)
     * 500
 
+References:
+* https://www.restapitutorial.com/httpstatuscodes.html
