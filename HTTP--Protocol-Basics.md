@@ -1,12 +1,40 @@
 ### HTTP  Protocol Basics
 * client Server architecture
-* HTTP Verbs  
+* HTTP Verbs
+  * Get
+  * Post
+  * Put
+  * Delete  
 * HTTP request
-* HTTP request Headers
+  * Request URL
+    * Query Params
+  * Request Headers
+  * Request Body
+* HTTP request Headers (meta information of request)
+  * Cookie
+  * Content­Type
+  * Accept
+  * Content­Length
 * HTTP response
-* HTTP request Headers
+  * Response Code
+  * Response status
+  * Response Headers
+  * Response Body
+* HTTP request Headers (meta information of response)
+  * Set-Cookie
+  * Content­Length
+  * Content­Type
 * HTTP request Chaining
 * HTTP Authentication 
   * Managing Session
 * HTTP status codes 
+  * 2xx (successful)
+    * 201
+    * 203
+    * 204
+  * 4xx (client error)
+    * 400
+    * 401
+  * 5xx (server error)
+    * 500
 
