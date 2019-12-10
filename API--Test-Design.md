@@ -4,7 +4,7 @@
   1.  Arrange
   1.  Trigger
   1.  Assert
-* Test Design Techniques
+### Test Design Techniques
   * Positive Scenarios
      * Input Validation -with all valid mandatory and optional parameters
      * with only valid mandatory
