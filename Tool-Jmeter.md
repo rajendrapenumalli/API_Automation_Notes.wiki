@@ -22,3 +22,5 @@
 * Groovy Scripting
 * Jmeter Plugin Manager-Plugins
 * Jmeter Non Test Elements
+* Jmeter Debugging
+* Jmeter logging
