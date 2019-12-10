@@ -16,4 +16,5 @@
 * Jmeter Timers
 * Jmeter project Creation from browser request raw data
 * Jmeter project Creation from Swagger documentation
+* Jmeter File Upload
 * Groovy Scriping
