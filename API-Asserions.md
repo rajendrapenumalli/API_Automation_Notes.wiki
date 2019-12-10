@@ -5,3 +5,5 @@
    * JSON path 
    * XPATH 
 1. Regex pattern
+1. Composite Assertion
+1. SLA
