@@ -17,7 +17,7 @@
 * Jmeter Timers
 * Jmeter project Creation from browser request raw data
 * Jmeter project Recording by Proxy
-* Jmeter project Creation from Swagger documentation
+* Jmeter project Creation from Swagger documentation : Swagger Code Gen
 * Jmeter File Upload
 * Groovy Scripting
 * Jmeter Plugin Manager-Plugins
