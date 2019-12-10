@@ -1,3 +1,5 @@
+* REST(REpresentational State Transfer) services
+* Web resources/services are represented using a uniform URL
 * API Documentation
   * Spec Documentation
   * Swagger Documentation  
