@@ -21,3 +21,4 @@
 * Jmeter File Upload
 * Groovy Scripting
 * Jmeter Plugin Manager-Plugins
+* Jmeter Non Test Elements
