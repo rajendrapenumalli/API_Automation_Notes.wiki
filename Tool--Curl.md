@@ -1,2 +1,2 @@
-### Tool- curl 
+### Tool- Curl 
 * Scripting : bash or Shell scripting
