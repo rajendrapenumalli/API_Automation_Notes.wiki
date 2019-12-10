@@ -24,3 +24,4 @@
 * Jmeter Non Test Elements
 * Jmeter Debugging
 * Jmeter logging
+* Jmeter in Container
