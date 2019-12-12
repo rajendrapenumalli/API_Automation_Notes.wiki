@@ -27,3 +27,7 @@
 * Jmeter in Container
 * Jmeter +Influx+Graphana Integration 
 * Jmeter Books
+* jmeter-pros-load-testing-checklist
+
+### References
+* https://guides.co/g/the-jmeter-pros-load-testing-checklist/23664
