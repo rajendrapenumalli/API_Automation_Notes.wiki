@@ -3,16 +3,15 @@
 
 * #### Installing curl utility on Linux
 
-* ##### curl flags
-
-  -c : cookie
-  -A : User Agant
-  -X : HTTP MEthod(GET/POST/PUT/DELETE) 
-  -H : header
-  -d : data
-  -s : ilent
-  -v : verbose
-  -o : output 
+##### curl flags
+*   -c : cookie
+*   -A : User Agant
+*   -X : HTTP MEthod(GET/POST/PUT/DELETE) 
+*   -H : header
+*   -d : data
+*   -s : silent
+*   -v : verbose
+*   -o : output 
   
 * #### Sending GET Request via Curl
     _curl -X GET -H "Content-Type: application/json"  "http://localhost:3000/employees"_
