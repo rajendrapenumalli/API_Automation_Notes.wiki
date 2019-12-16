@@ -109,7 +109,26 @@ public class SampleAPITest {
 
 }
 ```
+#### Request with Query params
+* Get Request with query params: http://192.168.20.150:3000/employees?name=rajendra&age=15
+```
+public class SampleAPITest {
+ 
+ @Test
+ public void GetEmpDetails()
+ {   
+    RestAssured.baseURI = "http://192.168.20.150:3000";
+    RequestSpecification request = RestAssured.given();
+    request.param("name", "rajendra").param("age", "15");
+    request.header("Content-Type", "application/json");
+    
+    Response response = request.get("/employees/1");
+    String responseBody = response.getBody().asString();
+    System.out.println("Response Body is =>  " + responseBody);
+ }
+}
 
+```
 
 #### > Mavenised Rest Assured Project
 
