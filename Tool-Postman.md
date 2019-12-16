@@ -6,6 +6,7 @@
 ### Important Things:
 * Postman Interceptor Extension
 * Work-spaces
+* Collections
 * Newman
 
 #### DownloadLinks:
