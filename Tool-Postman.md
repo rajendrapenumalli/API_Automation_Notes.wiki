@@ -6,7 +6,7 @@
 ### Important Things:
 * Postman Interceptor Extension
 * Work-spaces
-*
+* Newman
 
 #### DownloadLinks:
 * https://www.getpostman.com/downloads/
