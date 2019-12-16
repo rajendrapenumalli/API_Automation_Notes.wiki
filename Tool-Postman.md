@@ -1,5 +1,7 @@
 ### Tool-Postman
-
+* Post man available in two forms:
+  * As a native app (More robust and has many features)
+  * As a browser plugin (light weight)
 
 #### DownloadLinks:
 * https://www.getpostman.com/downloads/
