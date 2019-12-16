@@ -1,5 +1,5 @@
 ### HTTP  Protocol Basics
-* client Server architecture
+* Client Server architecture
 * HTTP Verbs
   * Get
   * Post
@@ -15,6 +15,8 @@
   * Content­Type
   * Accept
   * Content­Length
+* Session Management
+* Cookie Manager
 * HTTP response
   * Response Code
   * Response status
