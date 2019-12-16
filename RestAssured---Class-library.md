@@ -43,7 +43,7 @@ public class SimplePostTest {
    RequestSpecification request = RestAssured.given();
    JSONObject requestParams = new JSONObject();
    requestParams.put("name", "Rajendra"); 
-   requestParams.put("Salary", "20000")
+   requestParams.put("salary", "20000")
    request.header("Content-Type", "application/json");
    request.body(requestParams.toJSONString());
    Response response = request.post("/employees");
@@ -61,6 +61,28 @@ public class SimplePostTest {
 ```
 ##### PUT Request
 ```
+public class SimplePostTest {
+ 
+ @Test
+ public void GetWeatherDetails()
+ { int empid=122;  
+   RestAssured.baseURI = "http://192.168.20.150:3000";
+   RequestSpecification request = RestAssured.given();
+
+  JSONObject requestParams = new JSONObject();
+   requestParams.put("name", "Rajendra"); 
+   requestParams.put("salary", "21000")
+
+   request.header("Content-Type", "application/json"); 
+   request.body(requestParams.toJSONString());
+
+   Response response = request.put("/update/"+ empid);
+
+   int statusCode = response.getStatusCode();
+   System.out.println(response.asString());
+   Assert.assertEquals(statusCode, 200);
+}
+}
 ```
 ##### DELETE Request
 ```
