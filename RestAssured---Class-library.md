@@ -86,6 +86,26 @@ public class SimplePostTest {
 ```
 ##### DELETE Request
 ```
+public class SimplePostTest {
+ 
+ @Test
+ public void GetWeatherDetails()
+ { int empid=122;  
+   RestAssured.baseURI = "http://192.168.20.150:3000";
+   RequestSpecification request = RestAssured.given();
+
+   request.header("Content-Type", "application/json"); 
+   Response response = request.delete("/employees/"+ empid);
+
+   int statusCode = response.getStatusCode();
+   System.out.println(response.asString());
+   Assert.assertEquals(statusCode, 200);
+ 
+   String jsonString =response.asString();
+   Assert.assertEquals(jsonString.contains("successfully! deleted Records"), true);
+ }
+
+}
 ```
 
 
