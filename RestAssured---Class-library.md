@@ -19,10 +19,10 @@ import io.restassured.http.Method;
 import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;
  
-public class SimpleGetTest {
+public class SampleAPITest {
  
  @Test
- public void GetWeatherDetails()
+ public void GetEmpDetails()
  {   
     RestAssured.baseURI = "http://192.168.20.150:3000";
     RequestSpecification request = RestAssured.given();
@@ -34,10 +34,10 @@ public class SimpleGetTest {
 ```
 ##### POST Request
 ```
-public class SimplePostTest {
+public class SampleAPITest {
  
  @Test
- public void GetWeatherDetails()
+ public void PostEmpDetails()
  {   
    RestAssured.baseURI = "http://192.168.20.150:3000";
    RequestSpecification request = RestAssured.given();
@@ -61,10 +61,10 @@ public class SimplePostTest {
 ```
 ##### PUT Request
 ```
-public class SimplePostTest {
+public class SampleAPITest {
  
  @Test
- public void GetWeatherDetails()
+ public void PutEmpDetails()
  { int empid=122;  
    RestAssured.baseURI = "http://192.168.20.150:3000";
    RequestSpecification request = RestAssured.given();
@@ -76,7 +76,7 @@ public class SimplePostTest {
    request.header("Content-Type", "application/json"); 
    request.body(requestParams.toJSONString());
 
-   Response response = request.put("/update/"+ empid);
+   Response response = request.put("/employees/"+ empid);
 
    int statusCode = response.getStatusCode();
    System.out.println(response.asString());
@@ -86,10 +86,10 @@ public class SimplePostTest {
 ```
 ##### DELETE Request
 ```
-public class SimplePostTest {
+public class SampleAPITest {
  
  @Test
- public void GetWeatherDetails()
+ public void DeleteEmpDetails()
  { int empid=122;  
    RestAssured.baseURI = "http://192.168.20.150:3000";
    RequestSpecification request = RestAssured.given();
