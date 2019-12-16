@@ -3,6 +3,11 @@
   * As a native app (More robust and has many features)
   * As a browser plugin (light weight)
 
+### Important Things:
+* Postman Interceptor Extension
+* Work-spaces
+*
+
 #### DownloadLinks:
 * https://www.getpostman.com/downloads/
 * https://www.linkedin.com/pulse/postman-beginners-cheat-sheet-api-testing-glenn-raul-robinson
