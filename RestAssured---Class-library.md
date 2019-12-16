@@ -26,6 +26,8 @@ public class SampleAPITest {
  {   
     RestAssured.baseURI = "http://192.168.20.150:3000";
     RequestSpecification request = RestAssured.given();
+    request.header("Content-Type", "application/json");
+    
     Response response = request.request(Method.GET, "/employees/1");
     String responseBody = response.getBody().asString();
     System.out.println("Response Body is =>  " + responseBody);
@@ -41,10 +43,12 @@ public class SampleAPITest {
  {   
    RestAssured.baseURI = "http://192.168.20.150:3000";
    RequestSpecification request = RestAssured.given();
+   request.header("Content-Type", "application/json");
+
    JSONObject requestParams = new JSONObject();
    requestParams.put("name", "Rajendra"); 
    requestParams.put("salary", "20000")
-   request.header("Content-Type", "application/json");
+
    request.body(requestParams.toJSONString());
    Response response = request.post("/employees");
 
@@ -68,14 +72,13 @@ public class SampleAPITest {
  { int empid=122;  
    RestAssured.baseURI = "http://192.168.20.150:3000";
    RequestSpecification request = RestAssured.given();
+   request.header("Content-Type", "application/json");
 
-  JSONObject requestParams = new JSONObject();
+   JSONObject requestParams = new JSONObject();
    requestParams.put("name", "Rajendra"); 
    requestParams.put("salary", "21000")
-
-   request.header("Content-Type", "application/json"); 
+ 
    request.body(requestParams.toJSONString());
-
    Response response = request.put("/employees/"+ empid);
 
    int statusCode = response.getStatusCode();
@@ -93,10 +96,9 @@ public class SampleAPITest {
  { int empid=122;  
    RestAssured.baseURI = "http://192.168.20.150:3000";
    RequestSpecification request = RestAssured.given();
-
    request.header("Content-Type", "application/json"); 
-   Response response = request.delete("/employees/"+ empid);
 
+   Response response = request.delete("/employees/"+ empid);
    int statusCode = response.getStatusCode();
    System.out.println(response.asString());
    Assert.assertEquals(statusCode, 200);
