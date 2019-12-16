@@ -3,6 +3,7 @@
   * Private IP
   * Password
   * CC numbers..etc
+  * Server information
 * Input Parameter Validation
 * HTTPS
 * Authentication and Authorization
