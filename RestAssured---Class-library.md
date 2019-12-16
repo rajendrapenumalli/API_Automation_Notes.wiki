@@ -10,6 +10,63 @@
   * Junit
   * GSON
   * Log4j
+
+##### GET Request
+```
+import org.testng.annotations.Test;
+import io.restassured.RestAssured;
+import io.restassured.http.Method;
+import io.restassured.response.Response;
+import io.restassured.specification.RequestSpecification;
+ 
+public class SimpleGetTest {
+ 
+ @Test
+ public void GetWeatherDetails()
+ {   
+    RestAssured.baseURI = "http://192.168.20.150:3000";
+    RequestSpecification request = RestAssured.given();
+    Response response = request.request(Method.GET, "/employees/1");
+    String responseBody = response.getBody().asString();
+    System.out.println("Response Body is =>  " + responseBody);
+ }
+}
+```
+##### POST Request
+```
+public class SimplePostTest {
+ 
+ @Test
+ public void GetWeatherDetails()
+ {   
+   RestAssured.baseURI = "http://192.168.20.150:3000";
+   RequestSpecification request = RestAssured.given();
+   JSONObject requestParams = new JSONObject();
+   requestParams.put("name", "Rajendra"); 
+   requestParams.put("Salary", "20000")
+   request.header("Content-Type", "application/json");
+   request.body(requestParams.toJSONString());
+   Response response = request.post("/employees");
+
+   String responseBody = response.getBody().asString();
+   System.out.println("Response Body is =>  " + responseBody);
+
+   int statusCode = response.getStatusCode();
+   Assert.assertEquals(statusCode, "201");
+   String successCode = response.jsonPath().get("SuccessCode");
+   Assert.assertEquals( "Correct Success code was returned", successCode, "OPERATION_SUCCESS");
+ }
+ 
+}
+```
+##### PUT Request
+```
+```
+##### DELETE Request
+```
+```
+
+
 #### > Mavenised Rest Assured Project
 
 
