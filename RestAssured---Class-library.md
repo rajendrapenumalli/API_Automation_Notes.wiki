@@ -17,3 +17,4 @@
 
 ### References:
 * http://rest­assured.io/
+* https://www.toolsqa.com/rest-assured/rest-api-test-using-rest-assured/
