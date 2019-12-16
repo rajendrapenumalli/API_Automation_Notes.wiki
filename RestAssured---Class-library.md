@@ -28,7 +28,7 @@ public class SampleAPITest {
     RequestSpecification request = RestAssured.given();
     request.header("Content-Type", "application/json");
     
-    Response response = request.request(Method.GET, "/employees/1");
+    Response response = request.get("/employees/1");
     String responseBody = response.getBody().asString();
     System.out.println("Response Body is =>  " + responseBody);
  }
