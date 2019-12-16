@@ -1,5 +1,8 @@
 ### API Security Testing
 * Sensitive data exposure in URL
+  * Private IP
+  * Password
+  * CC numbers..etc
 * Input Parameter Validation
 * HTTPS
 * Authentication and Authorization
