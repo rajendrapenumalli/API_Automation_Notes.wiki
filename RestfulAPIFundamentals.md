@@ -18,3 +18,6 @@
 
 **Collections**:
 1. a set of resources, e.g. companies is the collection of the company resource.
+
+### References:
+1. https://medium.com/better-programming/restful-api-designing-guidelines-the-best-practices-39454135f61
