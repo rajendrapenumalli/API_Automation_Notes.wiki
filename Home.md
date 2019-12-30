@@ -3,7 +3,7 @@
 
 * REST(REpresentational State Transfer) services
 * Web resources/services are represented using a uniform URL
-* API Documentation
+* [API Documentation](https://gsa.github.io/api-documentation-template/api-docs/)
   * Spec Documentation
   * Swagger Documentation  
 * API Client
