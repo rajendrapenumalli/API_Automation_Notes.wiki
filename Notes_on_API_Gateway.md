@@ -8,9 +8,9 @@
 ##### Direct Pattern
 ![](https://github.com/rajendrapenumalli/API_Automation_Notes/blob/master/DirectPattren_1.png)
 ##### API Gateway
-
-
+![](https://github.com/rajendrapenumalli/API_Automation_Notes/blob/master/GatewayPattren_2.png)
 ##### Backend for Frontend 
+
 
 #### Keywords:
 * Service/API Management
