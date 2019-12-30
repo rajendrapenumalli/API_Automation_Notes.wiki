@@ -42,4 +42,5 @@
 * TCP -Protocol Level Interactions
 
 References:
+* https://github.com/rajendrapenumalli/API_Automation_Notes/blob/master/Http_protocol_basics.pdf
 * https://www.restapitutorial.com/httpstatuscodes.html
