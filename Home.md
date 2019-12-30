@@ -46,6 +46,8 @@ API Automation  typically comprise three steps. These usually go by the names:
 
 
 ### References:
+* https://restfulapi.net
+* https://medium.com/better-programming/the-4-levels-of-rest-debugging-e35269e9da18
 * https://github.com/rajendrapenumalli/automation-api-quickstart
 * https://github.com/rajendrapenumalli/curl-code-snippets
 
