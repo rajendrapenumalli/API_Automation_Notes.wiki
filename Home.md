@@ -16,6 +16,8 @@
   * SOAP
   * Restful
 * API Payload
+* API Gateway
+* API Management
 * API Data
 * API Validation
  * Response Code  
