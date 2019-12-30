@@ -10,7 +10,7 @@
 ##### API Gateway
 ![](https://github.com/rajendrapenumalli/API_Automation_Notes/blob/master/GatewayPattren_2.png)
 ##### Backend for Frontend 
-
+![](https://github.com/rajendrapenumalli/API_Automation_Notes/blob/master/3_Backend_ForFront_End.png)
 
 #### Keywords:
 * Service/API Management
