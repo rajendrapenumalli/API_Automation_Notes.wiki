@@ -6,8 +6,9 @@
 
 #### 3 Types of micro-services design patterns (communication patterns)
 ##### Direct Pattern
-
+![](https://github.com/rajendrapenumalli/API_Automation_Notes/blob/master/DirectPattren_1.png)
 ##### API Gateway
+
 
 ##### Backend for Frontend 
 
