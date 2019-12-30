@@ -1,6 +1,9 @@
 #### API Automation Tools and Frameworks
 ![API_Automation_Tools_Frameworks.jpg](https://github.com/rajendrapenumalli/API_Automation_Notes/blob/master/API_Automation_Tools_Frameworks.jpg)
 
+#### Basic elements of Rest request
+![](https://github.com/rajendrapenumalli/API_Automation_Notes/blob/master/basicElementsOfrestrequest.png)
+
 * REST(REpresentational State Transfer) services
 * Web resources/services are represented using a uniform URL
 * [API Documentation](https://gsa.github.io/api-documentation-template/api-docs/)
