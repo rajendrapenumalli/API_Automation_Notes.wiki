@@ -19,3 +19,7 @@
 
 #### Keywords:
 * Service/API Management
+
+
+### References
+* https://tsh.io/blog/design-patterns-in-microservices-api-gateway-bff-and-more/
