@@ -39,6 +39,7 @@
     * 401
   * 5xx (server error)
     * 500
+* TCP -Protocol Level Interactions
 
 References:
 * https://www.restapitutorial.com/httpstatuscodes.html
