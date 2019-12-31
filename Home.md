@@ -35,6 +35,7 @@
 * Encryption
 * Request Chaining
 * Parsing Response
+* RestFul Web Service-CORS Support
 * Tools
   * SoapUI
   * PostMan
