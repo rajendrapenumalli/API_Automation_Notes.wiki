@@ -19,6 +19,9 @@
 * API Gateway
 * API Management
 * API Data
+* Http methods 
+* CRUD Operations
+* Idempotence
 * API Validation
  * Response Code  
  * Response headers
