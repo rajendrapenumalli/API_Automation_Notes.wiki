@@ -39,6 +39,7 @@
 * Jmeter Debugging
   * Debug Sampler
   * Log View
+  * Property View
 * Jmeter logging
 * Jmeter in Container
 * Jmeter +Influx+Graphana Integration 
