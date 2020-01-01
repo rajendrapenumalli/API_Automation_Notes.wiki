@@ -1,49 +1,50 @@
-### Tool-Jmeter
-* Jmeter project
-* Jmeter properties
-* Jmeter user defined variables(UDV)
-* Jmeter variables
-* Jmeter functions
-* Jmeter project elements
-* Jmeter samplers
-  * HTTP Samplet
+### Tool-JMeter
+* JMeter project
+* JMeter properties
+* JMeter user defined variables(UDV)
+* JMeter variables
+* JMeter functions
+* JMeter project elements
+* JMeter samplers
+  * HTTP Sampler
   * Debug Sampler
   * JSR223 Sampler
   * JDBC Sampler
-* Jmeter config elements
+* JMeter config elements
   * CSV Data Set Config
   * HTTP Header Manager
   * HTTP Cookie Manager
   * HTTP Request Defaults 
-* Jmeter assertions
+* JMeter assertions
   * Response Assertion ( Request Data, Request/Response Headers, Request/Response Headers, Response Message)
   * Xpath
   * JSON Path
-  * Regex Pattren
-* Jmeter command line options
-* Jmeter ThreadGroup
-* Jmeter ThreadGroup Settings
+  * Regex Pattern
+* JMeter command line options
+* JMeter Thread Group
+* JMeter Thread Group Settings
   * Rampup time
   * Thread count
   * Thread loop count
-* Jmeter Timers
-* Jmeter project Creation from browser request raw data
-* Jmeter project Recording by Proxy
-* Jmeter project Creation from Swagger documentation : Swagger Code Gen
-* Jmeter File Upload
+* JMeter Timers
+* JMeter project Creation from browser request raw data
+* JMeter project Recording by Proxy
+* JMeter project Creation from Swagger documentation : Swagger Code Gen
+* JMeter File Upload
 * Groovy Scripting
-* Jmeter Plugin Manager-Plugins
-* Jmeter Non Test Elements
+* JMeter Plugin Manager-Plugins
+* JMeter Non Test Elements
   * Http(s) Script Recording Controller
   * Property Display
-* Jmeter Debugging
+* JMeter Debugging
+  * Listener
   * Debug Sampler
   * Log View
   * Property View
-* Jmeter logging
-* Jmeter in Container
-* Jmeter +Influx+Graphana Integration 
-* Jmeter Books
+* JMeter logging
+* JMeter in Container
+* JMeter +Influx+Graphana Integration 
+* JMeter Books
 * jmeter-pros-load-testing-checklist
 ### Jmeter Test Suite Implementation -Best Practices
 * Making suite to run with different Test data
