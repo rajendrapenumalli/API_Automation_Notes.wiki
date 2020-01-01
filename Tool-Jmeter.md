@@ -63,3 +63,4 @@
 * https://hellotestworld.com/2016/02/02/cheatsheet-for-jmeter-__time-function-calls/
 * https://hellotestworld.com/2015/12/30/iterating-over-a-csv-file-in-jmeter/#comment-5835
 * https://hellotestworld.com/2013/05/02/write-a-file-from-a-jmeter-script/#comment-5888
+* https://gist.github.com/smithbr/2c388ab1b9d799c9fc54fe2347ff25d7
