@@ -62,3 +62,4 @@
 * http://performanceoptimize.blogspot.com/2017/04/RegularExpressionCheatSheet.html
 * https://hellotestworld.com/2016/02/02/cheatsheet-for-jmeter-__time-function-calls/
 * https://hellotestworld.com/2015/12/30/iterating-over-a-csv-file-in-jmeter/#comment-5835
+* https://hellotestworld.com/2013/05/02/write-a-file-from-a-jmeter-script/#comment-5888
