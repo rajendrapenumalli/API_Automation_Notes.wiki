@@ -58,3 +58,4 @@
 ### References
 * https://guides.co/g/the-jmeter-pros-load-testing-checklist/23664
 * https://gerardnico.com/jmeter/start
+* https://dzone.com/articles/the-groovy-templates-cheat-sheet-for-jmeter
