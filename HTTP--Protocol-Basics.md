@@ -31,14 +31,15 @@
   * Managing Session
 * HTTP status codes 
   * 2xx (successful)
-    * 201
-    * 203
-    * 204
+    * 201 : Created
+    * 203 : Non-Authoritative Information
+    * 204 : No content
   * 4xx (client error)
-    * 400
-    * 401
+    * 400 : 400 Bad Request
+    * 401 : Un Authorised
+    * 404 : Not Found
   * 5xx (server error)
-    * 500
+    * 500 :  Internal Server Error
 * TCP -Protocol Level Interactions
 
 References:
