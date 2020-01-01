@@ -6,6 +6,9 @@
 * Jmeter functions
 * Jmeter project elements
 * Jmeter samplers
+  * HTTP Samplet
+  * Debug Sampler
+  * JDBC Sampler
 * Jmeter config elements
 * Jmeter assertions
 * Jmeter command line options
@@ -22,14 +25,17 @@
 * Groovy Scripting
 * Jmeter Plugin Manager-Plugins
 * Jmeter Non Test Elements
+  * Http(s) Script Recording Controller
+  * Property Display
 * Jmeter Debugging
 * Jmeter logging
 * Jmeter in Container
 * Jmeter +Influx+Graphana Integration 
 * Jmeter Books
 * jmeter-pros-load-testing-checklist
-### Jmeter Test Suite
-* Making suite to run with different Test data 
+### Jmeter Test Suite Implementation -Best Practices
+* Making suite to run with different Test data
+* Splitting and JMeter Scripts into Modules 
 
 ### References
 * https://guides.co/g/the-jmeter-pros-load-testing-checklist/23664
