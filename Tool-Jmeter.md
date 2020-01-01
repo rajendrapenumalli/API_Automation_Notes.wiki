@@ -11,8 +11,15 @@
   * JSR223 Sampler
   * JDBC Sampler
 * Jmeter config elements
+  * CSV Data Set Config
+  * HTTP Header Manager
+  * HTTP Cookie Manager
+  * HTTP Request Defaults 
 * Jmeter assertions
   * Response Assertion ( Request Data, Request/Response Headers, Request/Response Headers, Response Message)
+  * Xpath
+  * JSON Path
+  * Regex Pattren
 * Jmeter command line options
 * Jmeter ThreadGroup
 * Jmeter ThreadGroup Settings
@@ -30,6 +37,8 @@
   * Http(s) Script Recording Controller
   * Property Display
 * Jmeter Debugging
+  * Debug Sampler
+  * Log View
 * Jmeter logging
 * Jmeter in Container
 * Jmeter +Influx+Graphana Integration 
