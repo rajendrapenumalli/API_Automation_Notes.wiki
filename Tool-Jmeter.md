@@ -12,6 +12,7 @@
   * JDBC Sampler
 * Jmeter config elements
 * Jmeter assertions
+  * Response Assertion ( Request Data, Request/Response Headers, Request/Response Headers, Response Message)
 * Jmeter command line options
 * Jmeter ThreadGroup
 * Jmeter ThreadGroup Settings
