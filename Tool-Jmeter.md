@@ -33,6 +33,11 @@
 * JMeter File Upload
 * Groovy Scripting
 * JMeter Plugin Manager-Plugins
+  * Dummy Sampler
+  * Throughput Shaping Timer
+  * Custom Thread Group
+  * WebSocket Samplers by Peter Doornbosch
+  * jmeter - Mail/SMTP Support
 * JMeter Non Test Elements
   * Http(s) Script Recording Controller
   * Property Display
