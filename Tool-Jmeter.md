@@ -8,6 +8,7 @@
 * Jmeter samplers
   * HTTP Samplet
   * Debug Sampler
+  * JSR223 Sampler
   * JDBC Sampler
 * Jmeter config elements
 * Jmeter assertions
