@@ -8,7 +8,7 @@
 * HTTP request
   * Request URL
     * Query Params
-  * Request Headers
+  * Request Headers (meta info)
   * Request Body
 * HTTP request Headers (meta information of request)
   * Cookie
@@ -20,12 +20,14 @@
 * HTTP response
   * Response Code
   * Response status
-  * Response Headers
+  * Response Headers  (meta info)
   * Response Body
 * HTTP request Headers (meta information of response)
   * Set-Cookie
   * Content­Length
   * Content­Type
+    *  application/json
+    *   application/xml
 * HTTP request Chaining
 * HTTP Authentication 
   * Managing Session
