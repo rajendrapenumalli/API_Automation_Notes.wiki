@@ -60,3 +60,4 @@
 * https://gerardnico.com/jmeter/start
 * https://dzone.com/articles/the-groovy-templates-cheat-sheet-for-jmeter
 * http://performanceoptimize.blogspot.com/2017/04/RegularExpressionCheatSheet.html
+* https://hellotestworld.com/2016/02/02/cheatsheet-for-jmeter-__time-function-calls/
