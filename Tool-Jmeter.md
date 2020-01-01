@@ -28,6 +28,8 @@
 * Jmeter +Influx+Graphana Integration 
 * Jmeter Books
 * jmeter-pros-load-testing-checklist
+### Jmeter Test Suite
+* Making suite to run with different Test data 
 
 ### References
 * https://guides.co/g/the-jmeter-pros-load-testing-checklist/23664
