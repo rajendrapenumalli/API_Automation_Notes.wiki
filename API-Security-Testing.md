@@ -8,3 +8,7 @@
 * HTTPS
 * Authentication and Authorization
 * Consider Adding Timestamp in Request (to avoid brute forcing)
+
+
+### References:
+* https://github.com/shieldfy/API-Security-Checklist
