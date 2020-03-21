@@ -1,12 +1,13 @@
 ### API Security Testing
+* Input Parameter Validation
+* SQL Injection
 * Sensitive data exposure in URL
   * Private IP disclosure
   * Password
   * PII Data: like CC numbers..etc
   * Disclosure Server information in headers
-* Input Parameter Validation
 * Parameter tampering
-* HTTPS: Weak encryption
+* HTTPS: Weak encryption **on Edge servers**
 
 
 ### Best Practices
