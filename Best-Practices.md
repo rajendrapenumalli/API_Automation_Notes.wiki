@@ -6,3 +6,4 @@
 1. Enforcing SLA assertions
 1. Creating Suite that can  run in Sanity/Regression Modes
 1. Mock Dependencies
+1. Create Suites to Run on Multiple Environments (dev,qa,stg,prod)
