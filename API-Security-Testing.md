@@ -25,6 +25,9 @@
 ### Reference Standards 
 * OWASP Top 10
 * SANS 25
+* HIPPA compliance
+* SOX Compliance
+* PCI-DSS Compliance
 
 ### References:
 * https://github.com/shieldfy/API-Security-Checklist
