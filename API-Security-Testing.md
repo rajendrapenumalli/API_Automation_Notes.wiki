@@ -16,6 +16,8 @@
   * PII Data: like CC numbers..etc
   * Disclosure Server information in headers
 * Parameter tampering
+* Application error disclosure
+* Cookie not HttpOnly flag
 * HTTPS: Weak encryption **on Edge servers**
 
 
@@ -42,3 +44,4 @@
 
 ### References:
 * https://github.com/shieldfy/API-Security-Checklist
+* https://hackr.io/blog/top-10-open-source-security-testing-tools-for-web-applications
