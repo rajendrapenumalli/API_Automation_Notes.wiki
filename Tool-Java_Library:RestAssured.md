@@ -1,5 +1,26 @@
 ### RestAssured - Class library
+* Popular and Widely used java library for RestAPI Automation
+* We can utilize the advantages of Java or Groovy
+* Doesn’t have any limitations and can be combined with different frameworks.
 * Easy integration with existing framework and customization
+* Library provides an option of :
+  * writing any tests 
+  * performing any manipulations with data during the testing process leaving tests independent 
+##### Advantages:
+* Opportunity to apply ready-made tools without connecting additional libraries.
+* Comprehensive documentation is available on Github.
+* Extensive testing options in combination with different frameworks for testing and reports building.
+* Tests writing in the form of code using Java or Groovy with an option to update, improve the code’s quality or the number of tests.
+* Independence from the platform or development environment.
+##### Disadvantages:
+* The necessity of having a basic knowledge of Java, Groovy, Maven and the experience of working with dependencies, command line and IDE.
+* Code quality and time necessary for compilation directly impact test running speed.
+* No GUI as for Postman and Katalon Studio.
+* A tester has to connect and set up additional tools for reports building.
+* It will take some time to check general API working efficiency and spend time on test writing.
+##### Language Support:
+* Java or Groovy
+
 ##### Library Combinations-1:
   * RestAssured
   * TestNG
