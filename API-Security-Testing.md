@@ -20,6 +20,9 @@
 * OWASP Dependency Check utility
 * ZAP Proxy and Burp Suite for DAST
 
+### Reference Standards 
+* OWASP Top 10
+* SANS 25
 
 ### References:
 * https://github.com/shieldfy/API-Security-Checklist
