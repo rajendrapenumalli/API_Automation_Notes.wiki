@@ -1,3 +1,12 @@
+### Primary areas covered by security testing are:
+* Authentication
+* Authorization
+* Availability
+* Confidentiality
+* Integrity
+* Non-repudiation
+
+
 ### API Security Testing
 * Input Parameter Validation
 * SQL Injection
