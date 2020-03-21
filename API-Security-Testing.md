@@ -8,12 +8,14 @@
 * Parameter tampering
 * HTTPS: Weak encryption
 
+
 ### Best Practices
 * Consider adding timestamp in Request (to avoid brute forcing)
 * Authentication and Authorization
 * Using Static Code Analysis Like Sonarqube
 * Performing Dependency Check for Opensource Libraries
 * Performing Dynamic Application Security Testing  
+* Protecting from DOS Attacks
 
 ### Tools and Libraries to Help
 * SonarQube Static Code Analysis for Secure Coding Practices Review
