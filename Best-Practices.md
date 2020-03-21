@@ -8,3 +8,9 @@
 1. Mock Dependencies
 1. Create Suites to Run on Multiple Environments (dev,qa,stg,prod)
 1. Assertions with user friendly error messages
+1. Option to run in **headlessmode**
+1. Using fixtures (setup(), teardown()) from a base test.
+
+
+References:
+* https://medium.com/@alexsiminiuc/36-signs-that-you-are-still-bad-at-selenium-test-automation-d0e6a8ab7a9e
