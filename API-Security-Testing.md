@@ -10,6 +10,7 @@
 
 
 ### Best Practices
+* Infusing Security Practices in to SDLC
 * Consider adding timestamp in Request (to avoid brute forcing)
 * Authentication and Authorization
 * Using Static Code Analysis Like Sonarqube
