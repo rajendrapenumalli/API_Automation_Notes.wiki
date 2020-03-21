@@ -1,9 +1,29 @@
 #### API Automation Tools and Frameworks
 ![API_Automation_Tools_Frameworks.jpg](https://github.com/rajendrapenumalli/API_Automation_Notes/blob/master/API_Automation_Tools_Frameworks.jpg)
+### Tools
+  * SoapUI / SoapUI Pro or RestAPI
+  * PostMan
+  * JMeter
+### Libraries and Frameworks
+  * RestAssured
+  * cUrl +bash+shell Unit
+  * Katalaon Studio
+  * Node.js +frisby
+### Documents that supports API Automation
+  * WSDL
+  * WADL
+  * End points Description in a word document
+  * Swagger Documentation (Open API Specification)
+  * SwaggerCodegen
+### CRUX Of API Automation
+* API Automation  typically comprise three steps. These usually go by the names:
+  *  Arrange
+  *  Trigger
+  *  Assert
 
-#### Basic elements of Rest request
+
+### Basic elements of Rest request
 ![](https://github.com/rajendrapenumalli/API_Automation_Notes/blob/master/basicElementsOfrestrequest.png)
-
 * REST(REpresentational State Transfer) services
 * Web resources/services are represented using a uniform URL
 * [API Documentation](https://gsa.github.io/api-documentation-template/api-docs/)
@@ -39,20 +59,6 @@
 * Request Chaining
 * Parsing Response
 * RestFul Web Service-CORS Support
-* Tools
-  * SoapUI
-  * PostMan
-  * RestAssured
-  * JMeter
-  * cUrl +bash+shell Unit
-
-```
-API Automation  typically comprise three steps. These usually go by the names:
-  *  Arrange
-  *  Trigger
-  *  Assert
-```
-
 
 ### References:
 * https://restfulapi.net
