@@ -1,15 +1,19 @@
 ### API Security Testing
 * Sensitive data exposure in URL
-  * Private IP
+  * Private IP disclosure
   * Password
-  * CC numbers..etc
-  * Server information
+  * PII Data: like CC numbers..etc
+  * Disclosure Server information in headers
 * Input Parameter Validation
 * Parameter tampering
-* HTTPS
-* Authentication and Authorization
-* Consider Adding Timestamp in Request (to avoid brute forcing)
+* HTTPS: Weak encryption
 
+### Best Practices
+* Consider adding timestamp in Request (to avoid brute forcing)
+* Authentication and Authorization
+* Using Static Code Analysis Like Sonarqube
+* Performing Dependency Check for Opensource Libraries
+* Performing Dynamic Application Security Testing  
 
 ### References:
 * https://github.com/shieldfy/API-Security-Checklist
