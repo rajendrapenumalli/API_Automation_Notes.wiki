@@ -15,5 +15,11 @@
 * Performing Dependency Check for Opensource Libraries
 * Performing Dynamic Application Security Testing  
 
+### Tools and Libraries to Help
+* SonarQube Static Code Analysis for Secure Coding Practices Review
+* OWASP Dependency Check utility
+* ZAP Proxy and Burp Suite for DAST
+
+
 ### References:
 * https://github.com/shieldfy/API-Security-Checklist
