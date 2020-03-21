@@ -7,3 +7,4 @@
 1. Creating Suite that can  run in Sanity/Regression Modes
 1. Mock Dependencies
 1. Create Suites to Run on Multiple Environments (dev,qa,stg,prod)
+1. Assertions with user friendly error messages
