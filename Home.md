@@ -62,10 +62,11 @@
 
 ### References:
 * https://restfulapi.net
-* https://petstore.swagger.io/
 * https://medium.com/better-programming/the-4-levels-of-rest-debugging-e35269e9da18
 * https://github.com/rajendrapenumalli/automation-api-quickstart
 * https://github.com/rajendrapenumalli/curl-code-snippets
 * https://github.com/yosriady/api-development-tools
 
-
+### Sample Applications
+* https://restful-booker.herokuapp.com/apidoc/#api-Ping
+* https://petstore.swagger.io/
