@@ -70,3 +70,4 @@
 ### Sample Applications
 * https://restful-booker.herokuapp.com/apidoc/#api-Ping
 * https://petstore.swagger.io/
+* https://the-internet.herokuapp.com/
