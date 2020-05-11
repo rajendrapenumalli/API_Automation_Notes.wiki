@@ -25,6 +25,7 @@
 4. Cannot build up an intelligent project structure for the increased number of tests.
 5. No opportunity to conduct a debugging using breakpoints.
 #### DownloadLinks:
+* https://medium.com/velotio-perspectives/api-testing-using-postman-and-newman-6c68c33303fc
 * https://www.getpostman.com/downloads/
 * https://www.linkedin.com/pulse/postman-beginners-cheat-sheet-api-testing-glenn-raul-robinson
 * https://www.npmjs.com/package/newman
