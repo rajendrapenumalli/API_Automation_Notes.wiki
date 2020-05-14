@@ -80,4 +80,5 @@
   * Angular 5
   * Spring Boot
   * H2 DB
+* https://github.com/spring-petclinic/spring-petclinic-rest
   
