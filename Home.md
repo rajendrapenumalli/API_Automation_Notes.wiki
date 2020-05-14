@@ -72,3 +72,12 @@
 * https://petstore.swagger.io/
 * https://the-internet.herokuapp.com/
 * https://github.com/khoubyari/spring-boot-rest-example
+* https://github.com/mrin9/Angular-SpringBoot-REST-JWT
+  * Swagger
+  * JWT Token
+  * DB Schema
+  * Web UI
+  * Angular 5
+  * Spring Boot
+  * H2 DB
+  
