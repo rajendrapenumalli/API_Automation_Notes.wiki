@@ -83,4 +83,5 @@
 * https://github.com/spring-petclinic/spring-petclinic-rest
 * https://github.com/rkazarin/sample-jersey-webapp
 * https://github.com/gothinkster/golang-gin-realworld-example-app
+* https://github.com/proselytear/customerdemo
   
