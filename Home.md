@@ -85,3 +85,4 @@
 * https://github.com/gothinkster/golang-gin-realworld-example-app
 * https://github.com/proselytear/customerdemo
   
+* https://link.medium.com/TyCEsEBLD6
