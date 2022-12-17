@@ -68,6 +68,8 @@
 * https://github.com/yosriady/api-development-tools
 
 ### Sample Applications
+* Dummy JSON : https://dummyjson.com/
+* Fake Store https://github.com/ld-web/fake-store-api 
 * https://restful-booker.herokuapp.com/apidoc/#api-Ping
 * https://petstore.swagger.io/
 * https://the-internet.herokuapp.com/
@@ -89,8 +91,6 @@
 #### Web Applications Backed Up with API
 
 
-#### Fake JSON
- > https://dummyjson.com/ 
 
 
 
