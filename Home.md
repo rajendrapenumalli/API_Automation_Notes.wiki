@@ -83,6 +83,14 @@
 * https://github.com/spring-petclinic/spring-petclinic-rest
 * https://github.com/rkazarin/sample-jersey-webapp
 * https://github.com/gothinkster/golang-gin-realworld-example-app
-* https://github.com/proselytear/customerdemo
-  
+* https://github.com/proselytear/customerdemo  
 * https://link.medium.com/TyCEsEBLD6
+
+#### Web Applications Backed Up with API
+
+
+#### Fake JSON
+ > https://dummyjson.com/ 
+
+
+
